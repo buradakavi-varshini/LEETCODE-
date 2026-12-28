@@ -1,9 +1,7 @@
 class Solution(object):
     def minLights(self, lights):
         n = len(lights)
-
         diff = [0] * n
-
         for i in range(n):
             v = lights[i]
 
